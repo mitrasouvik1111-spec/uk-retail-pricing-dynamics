@@ -1,0 +1,668 @@
+{
+ "quotes": 9644996,
+ "months": 70,
+ "items": 681,
+ "shops": 6675,
+ "usable": 8734314,
+ "months_list_ok": true,
+ "pairs": 7559403,
+ "regular_pairs": 5376672,
+ "div_coverage": 0.9988270601667435,
+ "endings_by_band": {
+  "1. Under \u00a35 | Chains (10+ shops)": {
+   "Charm pence (.99/.95)": 0.073,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0,
+   "Round pounds (\u00a310, \u00a325)": 0.1518,
+   "Half pound (.50)": 0.1058,
+   "Other pence": 0.6695
+  },
+  "1. Under \u00a35 | Independents": {
+   "Charm pence (.99/.95)": 0.1055,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0,
+   "Round pounds (\u00a310, \u00a325)": 0.1199,
+   "Half pound (.50)": 0.1202,
+   "Other pence": 0.6544
+  },
+  "2. \u00a35-\u00a320 | Chains (10+ shops)": {
+   "Charm pence (.99/.95)": 0.1929,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0337,
+   "Round pounds (\u00a310, \u00a325)": 0.4612,
+   "Half pound (.50)": 0.1068,
+   "Other pence": 0.2055
+  },
+  "2. \u00a35-\u00a320 | Independents": {
+   "Charm pence (.99/.95)": 0.2435,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0196,
+   "Round pounds (\u00a310, \u00a325)": 0.2713,
+   "Half pound (.50)": 0.1361,
+   "Other pence": 0.3295
+  },
+  "3. \u00a320-\u00a3100 | Chains (10+ shops)": {
+   "Charm pence (.99/.95)": 0.2482,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0727,
+   "Round pounds (\u00a310, \u00a325)": 0.5985,
+   "Half pound (.50)": 0.0288,
+   "Other pence": 0.0518
+  },
+  "3. \u00a320-\u00a3100 | Independents": {
+   "Charm pence (.99/.95)": 0.1644,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0685,
+   "Round pounds (\u00a310, \u00a325)": 0.5946,
+   "Half pound (.50)": 0.0499,
+   "Other pence": 0.1225
+  },
+  "4. \u00a3100+ | Chains (10+ shops)": {
+   "Charm pence (.99/.95)": 0.1687,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.4099,
+   "Round pounds (\u00a310, \u00a325)": 0.3685,
+   "Half pound (.50)": 0.0031,
+   "Other pence": 0.0498
+  },
+  "4. \u00a3100+ | Independents": {
+   "Charm pence (.99/.95)": 0.0824,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.2113,
+   "Round pounds (\u00a310, \u00a325)": 0.6276,
+   "Half pound (.50)": 0.0059,
+   "Other pence": 0.0727
+  }
+ },
+ "endings_by_year": {
+  "2019": {
+   "Charm pence (.99/.95)": 0.1386,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0462,
+   "Half pound (.50)": 0.0832,
+   "Other pence": 0.3953,
+   "Round pounds (\u00a310, \u00a325)": 0.3367
+  },
+  "2020": {
+   "Charm pence (.99/.95)": 0.1342,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0477,
+   "Half pound (.50)": 0.0874,
+   "Other pence": 0.3824,
+   "Round pounds (\u00a310, \u00a325)": 0.3483
+  },
+  "2021": {
+   "Charm pence (.99/.95)": 0.1373,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0462,
+   "Half pound (.50)": 0.0869,
+   "Other pence": 0.3923,
+   "Round pounds (\u00a310, \u00a325)": 0.3372
+  },
+  "2022": {
+   "Charm pence (.99/.95)": 0.1357,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0453,
+   "Half pound (.50)": 0.085,
+   "Other pence": 0.4178,
+   "Round pounds (\u00a310, \u00a325)": 0.3162
+  },
+  "2023": {
+   "Charm pence (.99/.95)": 0.1407,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0483,
+   "Half pound (.50)": 0.0874,
+   "Other pence": 0.4154,
+   "Round pounds (\u00a310, \u00a325)": 0.3082
+  },
+  "2024": {
+   "Charm pence (.99/.95)": 0.146,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0481,
+   "Half pound (.50)": 0.0832,
+   "Other pence": 0.4076,
+   "Round pounds (\u00a310, \u00a325)": 0.315
+  },
+  "2025": {
+   "Charm pence (.99/.95)": 0.1442,
+   "Charm pounds (\u00a39, \u00a349, \u00a3199)": 0.0506,
+   "Half pound (.50)": 0.0788,
+   "Other pence": 0.4231,
+   "Round pounds (\u00a310, \u00a325)": 0.3032
+  }
+ },
+ "charm_increases": [
+  {
+   "before": "was .99",
+   "after": "still .99",
+   "n": 17948,
+   "share": 0.5786,
+   "median_step_gbp": 3.0,
+   "median_dlog": 0.1179,
+   "median_old_price": 24.99
+  },
+  {
+   "before": "was .99",
+   "after": "other ending",
+   "n": 6395,
+   "share": 0.2062,
+   "median_step_gbp": 0.26,
+   "median_dlog": 0.0962,
+   "median_old_price": 2.99
+  },
+  {
+   "before": "was .99",
+   "after": "moved to .00",
+   "n": 4364,
+   "share": 0.1407,
+   "median_step_gbp": 1.01,
+   "median_dlog": 0.0548,
+   "median_old_price": 24.99
+  },
+  {
+   "before": "was .99",
+   "after": "moved to .49/.50",
+   "n": 2314,
+   "share": 0.0746,
+   "median_step_gbp": 0.5,
+   "median_dlog": 0.0973,
+   "median_old_price": 6.99
+  },
+  {
+   "before": "was other",
+   "after": "other ending",
+   "n": 214417,
+   "share": 0.6091,
+   "median_step_gbp": 0.15,
+   "median_dlog": 0.069,
+   "median_old_price": 2.25
+  },
+  {
+   "before": "was other",
+   "after": "moved to .00",
+   "n": 88886,
+   "share": 0.2525,
+   "median_step_gbp": 2.1,
+   "median_dlog": 0.1054,
+   "median_old_price": 23.0
+  },
+  {
+   "before": "was other",
+   "after": "moved to .49/.50",
+   "n": 33216,
+   "share": 0.0944,
+   "median_step_gbp": 0.5,
+   "median_dlog": 0.0852,
+   "median_old_price": 4.0
+  },
+  {
+   "before": "was other",
+   "after": "still .99",
+   "n": 15524,
+   "share": 0.0441,
+   "median_step_gbp": 0.5,
+   "median_dlog": 0.0893,
+   "median_old_price": 6.09
+  }
+ ],
+ "charm_up_still_99": 0.5785758034879598,
+ "rise_size_by_ending": [
+  {
+   "band": "1. Under \u00a35",
+   "kind": ".99 kept",
+   "n": 772,
+   "median_rise": 0.2885
+  },
+  {
+   "band": "1. Under \u00a35",
+   "kind": "all other rises",
+   "n": 210684,
+   "median_rise": 0.08
+  },
+  {
+   "band": "2. \u00a35-\u00a320",
+   "kind": ".99 kept",
+   "n": 7022,
+   "median_rise": 0.1252
+  },
+  {
+   "band": "2. \u00a35-\u00a320",
+   "kind": "all other rises",
+   "n": 83898,
+   "median_rise": 0.069
+  },
+  {
+   "band": "3. \u00a320-\u00a3100",
+   "kind": ".99 kept",
+   "n": 7195,
+   "median_rise": 0.1144
+  },
+  {
+   "band": "3. \u00a320-\u00a3100",
+   "kind": "all other rises",
+   "n": 38865,
+   "median_rise": 0.0896
+  },
+  {
+   "band": "4. \u00a3100+",
+   "kind": ".99 kept",
+   "n": 2959,
+   "median_rise": 0.0924
+  },
+  {
+   "band": "4. \u00a3100+",
+   "kind": "all other rises",
+   "n": 31669,
+   "median_rise": 0.0743
+  }
+ ],
+ "yearly": [
+  {
+   "yr": 2019,
+   "n_pairs": 391674.0,
+   "freq_up": 0.04585,
+   "freq_down": 0.02829,
+   "avg_rise": 0.12197,
+   "avg_fall": 0.17753,
+   "avg_dlog": 0.00057
+  },
+  {
+   "yr": 2020,
+   "n_pairs": 289963.0,
+   "freq_up": 0.05595,
+   "freq_down": 0.05475,
+   "avg_rise": 0.16242,
+   "avg_fall": 0.1859,
+   "avg_dlog": -0.00109
+  },
+  {
+   "yr": 2021,
+   "n_pairs": 874463.0,
+   "freq_up": 0.05936,
+   "freq_down": 0.02865,
+   "avg_rise": 0.13401,
+   "avg_fall": 0.1858,
+   "avg_dlog": 0.00263
+  },
+  {
+   "yr": 2022,
+   "n_pairs": 991443.0,
+   "freq_up": 0.11426,
+   "freq_down": 0.03044,
+   "avg_rise": 0.10881,
+   "avg_fall": 0.17156,
+   "avg_dlog": 0.00721
+  },
+  {
+   "yr": 2023,
+   "n_pairs": 996045.0,
+   "freq_up": 0.08146,
+   "freq_down": 0.03801,
+   "avg_rise": 0.11609,
+   "avg_fall": 0.16527,
+   "avg_dlog": 0.00317
+  },
+  {
+   "yr": 2024,
+   "n_pairs": 998642.0,
+   "freq_up": 0.05234,
+   "freq_down": 0.03031,
+   "avg_rise": 0.1103,
+   "avg_fall": 0.15012,
+   "avg_dlog": 0.00122
+  },
+  {
+   "yr": 2025,
+   "n_pairs": 834442.0,
+   "freq_up": 0.06028,
+   "freq_down": 0.03297,
+   "avg_rise": 0.10718,
+   "avg_fall": 0.1353,
+   "avg_dlog": 0.002
+  }
+ ],
+ "by_shop_type": [
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2019,
+   "n_pairs": 280245,
+   "freq_change": 0.07143,
+   "freq_up": 0.04431,
+   "avg_rise": 0.11982
+  },
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2020,
+   "n_pairs": 222651,
+   "freq_change": 0.10843,
+   "freq_up": 0.05387,
+   "avg_rise": 0.1628
+  },
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2021,
+   "n_pairs": 664926,
+   "freq_change": 0.08748,
+   "freq_up": 0.05858,
+   "avg_rise": 0.13539
+  },
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2022,
+   "n_pairs": 735492,
+   "freq_change": 0.1518,
+   "freq_up": 0.12032,
+   "avg_rise": 0.10671
+  },
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2023,
+   "n_pairs": 738828,
+   "freq_change": 0.12133,
+   "freq_up": 0.08205,
+   "avg_rise": 0.11372
+  },
+  {
+   "shop_group": "Chains (10+ shops)",
+   "yr": 2024,
+   "n_pairs": 764719,
+   "freq_change": 0.08282,
+   "freq_up": 0.05064,
+   "avg_rise": 0.10917
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2019,
+   "n_pairs": 87019,
+   "freq_change": 0.05793,
+   "freq_up": 0.03897,
+   "avg_rise": 0.1085
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2020,
+   "n_pairs": 49606,
+   "freq_change": 0.08898,
+   "freq_up": 0.0634,
+   "avg_rise": 0.15187
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2021,
+   "n_pairs": 153051,
+   "freq_change": 0.07725,
+   "freq_up": 0.05782,
+   "avg_rise": 0.11284
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2022,
+   "n_pairs": 189679,
+   "freq_change": 0.09815,
+   "freq_up": 0.07899,
+   "avg_rise": 0.10806
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2023,
+   "n_pairs": 191359,
+   "freq_change": 0.08767,
+   "freq_up": 0.0658,
+   "avg_rise": 0.11315
+  },
+  {
+   "shop_group": "Independents",
+   "yr": 2024,
+   "n_pairs": 191876,
+   "freq_change": 0.07288,
+   "freq_up": 0.05414,
+   "avg_rise": 0.10688
+  }
+ ],
+ "peak_year": 2022,
+ "freq_share_of_rise": 1.533989125275773,
+ "calendar": [
+  {
+   "mon": 2,
+   "freq_up": 0.062,
+   "freq_down": 0.0256,
+   "n_pairs": 95699
+  },
+  {
+   "mon": 3,
+   "freq_up": 0.0683,
+   "freq_down": 0.0367,
+   "n_pairs": 363787
+  },
+  {
+   "mon": 4,
+   "freq_up": 0.0861,
+   "freq_down": 0.0331,
+   "n_pairs": 274261
+  },
+  {
+   "mon": 5,
+   "freq_up": 0.069,
+   "freq_down": 0.0363,
+   "n_pairs": 264126
+  },
+  {
+   "mon": 6,
+   "freq_up": 0.0598,
+   "freq_down": 0.0325,
+   "n_pairs": 370881
+  },
+  {
+   "mon": 7,
+   "freq_up": 0.0576,
+   "freq_down": 0.0351,
+   "n_pairs": 375720
+  },
+  {
+   "mon": 8,
+   "freq_up": 0.0612,
+   "freq_down": 0.0329,
+   "n_pairs": 391222
+  },
+  {
+   "mon": 9,
+   "freq_up": 0.0619,
+   "freq_down": 0.0344,
+   "n_pairs": 388558
+  },
+  {
+   "mon": 10,
+   "freq_up": 0.0623,
+   "freq_down": 0.0302,
+   "n_pairs": 393234
+  },
+  {
+   "mon": 11,
+   "freq_up": 0.0574,
+   "freq_down": 0.031,
+   "n_pairs": 393069
+  },
+  {
+   "mon": 12,
+   "freq_up": 0.0613,
+   "freq_down": 0.0271,
+   "n_pairs": 393035
+  }
+ ],
+ "hazard": {
+  "Chains": {
+   "age1": 0.2546461196398663,
+   "age6": 0.1147832143479018,
+   "median_months": 4.0
+  },
+  "Independents": {
+   "age1": 0.19105173876166243,
+   "age6": 0.06524064171122995,
+   "median_months": 7.0
+  },
+  "All shops": {
+   "age1": 0.2498382649788842,
+   "age6": 0.10164717116256863,
+   "median_months": 4.0
+  }
+ },
+ "sale_share_by_year": {
+  "2019": 0.0779,
+  "2020": 0.0866,
+  "2021": 0.0753,
+  "2022": 0.0643,
+  "2023": 0.0667,
+  "2024": 0.0699,
+  "2025": 0.0716
+ },
+ "sale_discount_median": 0.2222222222222222,
+ "sale_discount_q": [
+  0.1538,
+  0.3235
+ ],
+ "sale_discount_modes": {
+  "0.2": 0.1367,
+  "0.25": 0.0785,
+  "0.5": 0.0576,
+  "0.33": 0.0523,
+  "0.3": 0.0371
+ },
+ "post_sale": {
+  "Back to the same price": 0.7152,
+  "Lower than before the sale": 0.1588,
+  "Higher than before the sale": 0.126
+ },
+ "post_sale_n": 89024,
+ "post_sale_median_rise": 0.08961215868968714,
+ "benchmark_higher_2m": 0.12440750647709542,
+ "benchmark_lower_2m": 0.045360428661403614,
+ "sale_discount_by_div": {
+  "Alcohol & tobacco": 0.156,
+  "Clothing & footwear": 0.292,
+  "Communication": 0.204,
+  "Food & soft drinks": 0.231,
+  "Furniture & household": 0.2,
+  "Health": 0.178,
+  "Housing services": 0.2,
+  "Personal care & misc": 0.32,
+  "Recreation & culture": 0.2,
+  "Restaurants & hotels": 0.276,
+  "Transport": 0.2
+ },
+ "london_items_n": 604,
+ "london_share_items_dearer": 0.8360927152317881,
+ "region_premium": {
+  "North West": -0.0556,
+  "East Anglia": -0.0224,
+  "Yorkshire & Humber": -0.0217,
+  "Scotland": -0.0145,
+  "Wales": -0.0111,
+  "East Midlands": -0.0048,
+  "West Midlands": -0.0041,
+  "South West": -0.0018,
+  "North": -0.0003,
+  "South East": 0.0115,
+  "Northern Ireland": 0.0191,
+  "London": 0.0997
+ },
+ "london_by_division": {
+  "Communication": 0.0101,
+  "Alcohol & tobacco": 0.0326,
+  "Food & soft drinks": 0.0476,
+  "Recreation & culture": 0.0751,
+  "Transport": 0.0768,
+  "Housing services": 0.12,
+  "Personal care & misc": 0.126,
+  "Restaurants & hotels": 0.1313,
+  "Health": 0.1401,
+  "Furniture & household": 0.1888,
+  "Clothing & footwear": 0.2455
+ },
+ "london_top_items": [
+  [
+   "LUGGAGE TROLLEY CASE - 60-70CM",
+   1.368
+  ],
+  [
+   "CAR PARK CHARGES",
+   1.041
+  ],
+  [
+   "WINDOW-CLEAN 3-BED SEMI",
+   0.964
+  ],
+  [
+   "THEATRE ADULT EVES-FRONT STLLS",
+   0.944
+  ],
+  [
+   "WALL HANGING MIRROR UPTO 1.5SQ",
+   0.901
+  ],
+  [
+   "PLUMBER-DAYTIME HOURLY RATE",
+   0.89
+  ]
+ ],
+ "london_bottom_items": [
+  [
+   "PRIMARY SCHOOL- FIXED CHARGE",
+   -0.967
+  ],
+  [
+   "WOMEN'S SHOWERPROOF JACKET",
+   -0.346
+  ],
+  [
+   "GAS FIRE",
+   -0.245
+  ],
+  [
+   "CARBON FIBRE FISHING ROD",
+   -0.207
+  ]
+ ],
+ "london_by_division_items": {
+  "Alcohol & tobacco": 28,
+  "Clothing & footwear": 92,
+  "Communication": 2,
+  "Food & soft drinks": 188,
+  "Furniture & household": 74,
+  "Health": 14,
+  "Housing services": 15,
+  "Personal care & misc": 54,
+  "Recreation & culture": 76,
+  "Restaurants & hotels": 39,
+  "Transport": 22
+ },
+ "item_most_frequent": [
+  [
+   "KEROSENE - 1000L DELIVERED",
+   0.973
+  ],
+  [
+   "HOTEL 1 NIGHT PRICE",
+   0.759
+  ],
+  [
+   "PRINTER",
+   0.591
+  ],
+  [
+   "STRAWBERRIES PER KG OR PUNNET",
+   0.509
+  ],
+  [
+   "FRIDGE/FREEZER SPEC CAPACITIES",
+   0.419
+  ]
+ ],
+ "item_least_frequent": [
+  [
+   "E-CIG REFILL BOTTL/CART 2-10ML",
+   0.014
+  ],
+  [
+   "DECORATOR-DAILY RATE;SPEC HRS",
+   0.008
+  ],
+  [
+   "CARPENTER HOURLY RATE",
+   0.008
+  ],
+  [
+   "PLUMBER-DAYTIME HOURLY RATE",
+   0.006
+  ],
+  [
+   "ELECTRICIAN-DAYTIME RATE/HOUR",
+   0.004
+  ]
+ ]
+}
